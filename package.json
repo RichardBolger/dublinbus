@@ -1,0 +1,21 @@
+{
+  "name": "init",
+  "version": "0.1.0",
+  "description": "Dublin Bus CLI to fetch local bus times",
+  "main": "index.js",
+  "bin": {
+    "dublinbus": "./bin/dublinbus.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "cheerio": "^1.0.0-rc.12",
+    "yargs": "^17.7.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
