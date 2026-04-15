@@ -4,7 +4,8 @@
   "description": "Dublin Bus CLI to fetch local bus times",
   "main": "index.js",
   "bin": {
-    "dublinbus": "./bin/dublinbus.js"
+    "dublinbus": "./bin/dublinbus.js",
+    "dublin-weather": "./bin/weather-dublin.js"
   },
   "scripts": {
     "start": "node index.js",
